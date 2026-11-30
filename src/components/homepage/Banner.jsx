@@ -2,7 +2,7 @@ import { NavLink } from "react-router";
 
 const Banner = () => {
   return (
-    <div className="mt-10">
+    <div className="mt-33 lg:mt-10">
       <div className="hero bg-[#f3f3f3] lg:min-h-120 rounded-2xl md:p-20">
         <div className="hero-content flex-col lg:flex-row-reverse gap-10 lg:gap-20">
           <img alt="Banner Image" src="/src/assets/hero_img.jpg" className="w-auto lg:max-w-sm rounded-lg shadow-2xl"/>

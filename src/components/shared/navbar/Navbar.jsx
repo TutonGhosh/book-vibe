@@ -38,7 +38,7 @@ const Navbar = () => {
                 {links}
             </ul>
           </div>
-          <h1 className="font-bold text-lg md:text-2xl">BOOK VIBE</h1>
+          <h1 className="text-[15px] font-black md:text-3xl md:font-bold">BOOK VIBE</h1>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="flex items-center space-x-5">
@@ -46,8 +46,8 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end gap-3">
-          <a className="btn text-white bg-[#23BE0A]">Sign in</a>
-          <a className="btn text-white bg-[#59C6D2]">Sign up</a>
+          <a className="btn text-white bg-[#23BE0A] p-2 md:p-auto">Sign in</a>
+          <a className="btn text-white bg-[#59C6D2] p-2 md:p-auto">Sign up</a>
         </div>
       </div>
     </div>
