@@ -7,7 +7,7 @@ const BookCards = ({ book }) => {
       <Link to={`/bookdetails/${book.bookId}`} className="card w-72 h-112.5 shadow-sm rounded-xl border-[#f3f3f3]">
         <figure className="bg-[#f3f3f3] p-5 m-5 rounded-xl">
           <img
-            className="w-32.5 h-41 rounded-lg"
+            className="w-30 h-41 rounded-lg"
             src={book.image}
             alt={book.bookName}
           />

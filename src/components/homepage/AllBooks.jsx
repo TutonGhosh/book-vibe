@@ -1,5 +1,5 @@
 import { use } from "react";
-import BookCards from "./BookCards";
+import BookCards from "../ui/BookCards";
 
 const booksPromise = fetch('/booksData.json').then((res) => res.json());
 const AllBooks = () => {
