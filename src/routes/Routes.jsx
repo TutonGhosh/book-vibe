@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router";
 import MainLayout from "../layout/mainlayout/MainLayout";
 import Homepage from "../pages/homepage/Homepage";
-import Books from "../pages/books/Books";
+import ListedBooks from "../pages/books/ListedBooks";
 import ErrorPage from "../pages/errorpage/ErrorPage";
 import BookDetails from "../pages/bookdetails/BookDetails";
 
@@ -16,7 +16,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/books",
-        Component: Books
+        Component: ListedBooks
       },
       {
         path: "/bookdetails/:bookId",
