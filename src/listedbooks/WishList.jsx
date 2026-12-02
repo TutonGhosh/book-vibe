@@ -15,7 +15,7 @@ const WishList = () => {
     }
 
     return (
-        <div>
+        <div className='mt-5'>
             <h1 className='text-xl md:text-2xl font-bold'>WishList</h1>
             <div>
                 {
